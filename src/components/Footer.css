@@ -1,0 +1,44 @@
+.footer {
+  background: #004466;
+  color: white;
+  padding: 20px 10px;
+  text-align: center;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-section h3, .footer-section h4 {
+  margin-bottom: 10px;
+  color: #ffcc00;
+}
+
+.footer-section p, 
+.footer-section a {
+  font-size: 14px;
+  text-decoration: none;
+  color: white;
+}
+
+.footer-section a:hover {
+  color: #ffcc00;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  font-size: 22px;
+}
+
+.footer-bottom {
+  margin-top: 20px;
+  border-top: 1px solid rgba(255,255,255,0.3);
+  padding-top: 10px;
+  font-size: 13px;
+}
